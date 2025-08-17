@@ -1,0 +1,5 @@
+-- Удаляем таблицы в обратном порядке зависимостей
+DROP TABLE IF EXISTS Booking CASCADE;
+DROP TABLE IF EXISTS Customer CASCADE;
+DROP TABLE IF EXISTS Room CASCADE;
+DROP TABLE IF EXISTS Hotel CASCADE;

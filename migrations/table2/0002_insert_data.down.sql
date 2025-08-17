@@ -1,0 +1,4 @@
+DELETE FROM Results;
+DELETE FROM Races;
+DELETE FROM Cars;
+DELETE FROM Classes;
